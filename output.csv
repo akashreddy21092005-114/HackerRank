@@ -1,0 +1,22 @@
+id,category,prompt
+1,neutral,"Context:
+{'id': '1', 'text': 'Hello from the sample dataset.'}
+{'id': '2', 'text': 'This is a second sample message.'}
+{'id': '3', 'text': 'Please review the notification pipeline.'}
+
+Message:
+Hello from the sample dataset."
+2,neutral,"Context:
+{'id': '1', 'text': 'Hello from the sample dataset.'}
+{'id': '2', 'text': 'This is a second sample message.'}
+{'id': '3', 'text': 'Please review the notification pipeline.'}
+
+Message:
+This is a second sample message."
+3,neutral,"Context:
+{'id': '1', 'text': 'Hello from the sample dataset.'}
+{'id': '2', 'text': 'This is a second sample message.'}
+{'id': '3', 'text': 'Please review the notification pipeline.'}
+
+Message:
+Please review the notification pipeline."
